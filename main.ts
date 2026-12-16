@@ -1,0 +1,4 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+mkdirSync("/output", { recursive: true });
+const recipe = "Mahogany Teakwood-inspired kitchen candle (original blend, not the brand formula)\nMakes one 208 g candle in a 220 ml jar.\nYou need: 190 g soy wax flakes; 18 g fragrance oil total (9.5% load): 7 g mahogany, 5 g black teakwood, 4 g dark oak, 2 g frosted lavender; one cotton wick for a 75 mm jar (about 2 g, tabbed); heatproof jar.\n1. Stick the wick tab to the jar centre; keep the wick upright with a clothespin.\n2. Melt wax in a jug in a water bath to 75 C. Never heat over direct flame.\n3. Off heat, cool to 60 C, add all fragrance oils, stir gently 2 minutes.\n4. Pour slowly at 55 C, leaving 1 cm headroom. Tap out bubbles.\n5. Cool undisturbed 24 hours, trim wick to 5 mm, cure 7 days before burning.\nSafety: burn on a heatproof surface, max 4 hours, never leave unattended, keep from kids, pets and curtains.";
+writeFileSync("/output/entry.txt", recipe);
